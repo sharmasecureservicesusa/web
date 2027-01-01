@@ -1,146 +1,144 @@
 ---
 layout: page
-title: Safing - Love Freedom
+title: Portmaster - Application Firewall by Safing
+redirect_from:
+- /portmaster/
+- /technology/
 ---
 
-{% include header.html %}
-
-<section id="features" class="my-32 md:mt-16 md:mb-40">
- 
-  <div class="mx-auto grid grid-rows-auto grid-cols-1 grid-row-col lg:grid-cols-2 lg:grid-flow-col" style="max-width: 2000px;">
-    <div class="mx-auto lg:mr-0 lg:ml-auto mt-16 md:my-auto px-4 md:px-0">
-      <div class="md:ml-4 inline-block max-w-lg lg:mr-32">
-        <div class="pt-1 pb-1 pr-4 pl-2 rounded-full text-white text-xs flex break-words" style="background-color: #5c85ff; width: fit-content; width: -moz-fit-content;">
-          <img src="{{ site.img_url }}icons/info.svg" class="h-4 w-4 self-center mr-2">
-          Alpha Software: Portmaster is in active development
+<header class="header-two-container mt-20">
+  <div class="header-two-top">
+    <h1 class="header-two-top-title" style="max-width: 900px;">
+      Resist Network Surveillance
+    </h1>
+    <p class="header-two-top-desc" style="max-width: 750px;">
+      Portmaster is a free and open-source application firewall. Monitor every network connection on your computer and set per-application rules for what to block.
+    </p>
+    <div class="flex space-x-8 items-center justify-center">
+      <div class="space-x-8 items-center flex">
+        <a href="https://www.heise.de/tests/Datenschutz-Firewall-Portmaster-im-Test-9611687.html" class="hover-scale-in cursor-pointer hover-grayscale-in"><img src="{{ site.img_url }}external/heise_online.svg" style="height: 40px;"></a>
+        <a href="{{ site.seen_techlore_url }}" class="hover-scale-in cursor-pointer hover-grayscale-in"><img src="{{ site.img_url }}external/techlore.png"></a>
+      </div>
+      <div class="hidden lg:block">
+        {% include download_button.html unique_id="1" %}
+      </div>
+      <a href="{{ site.seen_itsfoss_url }}" class="hover-scale-in cursor-pointer hover-grayscale-in"><img src="{{ site.img_url }}external/itsfoss.png"></a>
+      <div class="space-x-8 items-center flex">
+        <a href="{{ site.seen_ghacks_url }}" class="hover-scale-in cursor-pointer hover-grayscale-in"><img src="{{ site.img_url }}external/ghacks.png"></a>
+      </div>
+    </div>
+    <div class="flex space-x-2 max-w-max mx-auto" style="margin-top: 10px;">
+      <div class="flex items-center" style="margin-left: -19px;">
+        <div class="flex items-center">
+          <span class="block">Version:</span>
+          <span style="color:white; margin-left: 8px; margin-right: 8px">{{ site.portmaster_version }} </span>
         </div>
-        <h2 style="max-width: 400px; line-height: 60px;" class="text-5xl tracking-tight font-extrabold leading-none pt-8 pb-10 lg:w-auto">
+        <div class="flex items-center">
+          <span class="block">Github Stars:</span>
+          <img src="{{ site.img_shields_io_stars_url }}" style="filter: invert(1); width: 70px; height: 38px; margin-left: -8px;">
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="header-two-bottom" style="margin-top: 2rem; position: relative;">
+      <div class="flex items-center justify-center space-x-4 mb-6">
+        <svg class="h-12 w-auto" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 128 128">
+          <g data-name="Main" fill-rule="evenodd">
+            <path fill="#fff" d="M176.11 36.73l-5-8.61a41.53 41.53 0 00-14.73 57.22l8.55-5.12a31.58 31.58 0 0111.19-43.49z" transform="translate(-127.99 .01)" style="isolation:isolate" opacity=".8"></path>
+            <path fill="#fff" d="M222.36 72.63a31.55 31.55 0 01-45 19.35l-4.62 8.84a41.54 41.54 0 0059.17-25.46z" transform="translate(-127.99 .01)" style="isolation:isolate" opacity=".8"></path>
+            <path fill="#fff" d="M197 83a19.66 19.66 0 01-19.25-32.57l-4.5-4.27A25.87 25.87 0 00198.59 89z" transform="translate(-127.99 .01)" style="isolation:isolate" opacity=".6"></path>
+            <path fill="#fff" d="M192 112.64A48.64 48.64 0 11240.64 64 48.64 48.64 0 01192 112.64zM256 64a64 64 0 10-64 64 64 64 0 0064-64z" transform="translate(-127.99 .01)"></path>
+          </g>
+        </svg>
+        <span style="font-size: 2.25rem; font-weight: 700; color: white; letter-spacing: -0.02em;">Portmaster</span>
+      </div>
+      <div class="element-x-center max-w-max mx-auto">
+          <video muted loop autoplay width="auto" height="auto" poster="{{ site.assets_url }}img/page-specific/landing/portmaster-thumbnail.png">
+              <source src="{{ site.assets_server_url }}video/landing_page/portmaster_tour.webm" type="video/webm" style="object-fit: cover; border-radius: 12px;">
+         </video>
+      </div>
+  </div>
+  <div class="header-bg">
+    <div class="wave-container" style="z-index: -1; bottom: unset; top: 440px; opacity: .45;">
+        <div class="wave-background" style="background-image: url({{ site.img_url }}page-specific/landing/landing-wave.svg); height: 195px; position: unset;"></div>
+    </div>
+  </div>
+</header>
+<section class="general-layout">
+  <div class="showcase-one-container-reverse">
+    <div class="showcase-one-left" style="max-width: 1150px;">
+      <img src="{{ site.img_url }}page-specific/portmaster/monitor-network-activity.png" alt="">
+    </div>
+    <div class="showcase-one-right">
+        <h2 class="showcase-one-right-title" style="max-width: 350px;">
           Monitor All Network Activity
         </h2>
-        <p class="text-md opacity-55 max-w-lg">
-          Discover everything that is happening on your computer. Expose every connection your applications make and detect evil ones. Finally get the power to act accordingly.
+        <p class="showcase-one-right-desc">
+          See every network connection your applications make in real time. Identify unexpected or unwanted connections and block them individually or by rule.
         </p>
-        <div class="py-10 sm:py-10 text-center sm:flex">
-          <a href="{{ site.portmaster_url }}">
-            <button type="button" style="background-color: #000;" class="transform hover:scale-95 inline-flex items-center px-10 py-3 border border-transparent text-xs leading-5 font-extrabold rounded-full text-white hover:bg-indigo-500 focus:outline-none focus:border-indigo-700 active:bg-indigo-700 transition duration-150 ease-in-out uppercase">
-              Discover the Portmaster
-            </button>
-          </a>
-        </div>
-      </div>
-    </div>
-    <div class="lg:-mr-20 ml-auto row-start-1 self-end md:self-start ">
-      <img class="" src="{{ site.img_url }}page-specific/portmaster/monitor-network-activity.png" alt="">
+        <a class="btn-secondary" href="{{ site.features_url }}">Discover More features</a>
     </div>
   </div>
-
-  <div class="mx-auto grid grid-rows-auto grid-cols-1 grid-row-col lg:grid-cols-2 lg:grid-flow-col mt-32 lg:mt-64 lg:pt-20" style="max-width: 1700px;">
-    <div class="row-start-2 lg:row-start-1 lg:col-start-2 mx-auto lg:ml-0 lg:mr-auto mt-16 md:my-auto px-4 md:px-0">
-      <div class="md:ml-4 inline-block max-w-lg lg:ml-32">
-        <div class="pt-1 pb-1 pr-4 pl-2 rounded-full text-white text-xs flex break-words" style="background-color: #5c85ff; width: fit-content; width: -moz-fit-content;">
-          <img src="{{ site.img_url }}icons/info.svg" class="h-4 w-4 self-center mr-2">
-          Alpha Software: Portmaster is in active development
-        </div>
-        <h2 style="max-width: 400px; line-height: 60px;" class="text-5xl tracking-tight font-extrabold leading-none pt-8 pb-10">
-          Block Trackers System-Wide
+  <div class="showcase-one-container">
+    <div class="showcase-one-left" style="max-width: 850px;">
+      <img src="{{ site.img_url }}page-specific/portmaster/block-trackers-system-wide.png" alt="">
+    </div>
+    <div class="showcase-one-right">
+        <h2 class="showcase-one-right-title" style="max-width: 450px;">
+            Block Trackers System-Wide
         </h2>
-        <p class="text-md opacity-55 max-w-lg" style="max-width: 471px;">
-          Protect your whole computer, not just your browser. Block all advertisements and trackers for every application. Easily add your own rules and block individual domains.
+        <p class="showcase-one-right-desc">
+          Block ads and trackers at the DNS level across all applications, not just your browser. Add custom rules or block specific domains as needed.
         </p>
-        <div class="py-10 sm:py-10 text-center sm:flex">
-          <a href="{{ site.portmaster_url }}">
-            <button type="button" style="background-color: #000;" class="transform hover:scale-95 inline-flex items-center px-10 py-3 border border-transparent text-xs leading-5 font-extrabold rounded-full text-white hover:bg-indigo-500 focus:outline-none focus:border-indigo-700 active:bg-indigo-700 transition duration-150 ease-in-out uppercase">
-              Discover the Portmaster
-            </button>
-          </a>
-        </div>
-      </div>
-    </div>
-    <div class="mx-auto md:ml-auto row-start-1 self-end md:self-center">
-      <img class="" src="{{ site.img_url }}page-specific/portmaster/block-trackers-system-wide.png" alt="">
+        <a class="btn-secondary" href="{{ site.features_url }}">Discover More features</a>
     </div>
   </div>
-
-  <div class="mx-auto grid grid-rows-auto grid-cols-1 grid-row-col lg:grid-cols-2 lg:grid-flow-col mt-32 lg:mt-64 lg:pt-20" style="max-width: 1700px;">
-    <div class="mx-auto lg:mr-0 lg:ml-auto mt-16 md:my-auto px-4 md:px-0">
-      <div class="md:ml-4 inline-block max-w-lg lg:mr-32">
-        <div class="pt-1 pb-1 pr-4 pl-2 rounded-full text-white text-xs flex break-words" style="background-color: #5c85ff; width: fit-content; width: -moz-fit-content;">
-          <img src="{{ site.img_url }}icons/info.svg" class="h-4 w-4 self-center mr-2">
-          Alpha Software: Portmaster is in active development
-        </div>
-        <h2 style="max-width: 400px; line-height: 60px;" class="text-5xl tracking-tight font-extrabold leading-none pt-8 pb-10 lg:w-auto">
-          Set Global &amp; per&#8209;App Settings
+  <div class="showcase-one-container-reverse">
+    <div class="showcase-one-left" style="max-width: 950px;">
+      <img src="{{ site.img_url }}page-specific/portmaster/set-global-and-per-app-configuration.png" alt="">
+    </div>
+    <div class="showcase-one-right">
+        <h2 class="showcase-one-right-title" style="max-width: 350px;">
+            Set Global & per‑App Settings
         </h2>
-        <p class="text-md opacity-55 max-w-lg">
-          Make your own rules. Completely cut off applications from the Internet. Or block all p2p connections except for certain apps. Or never connect to specific countries. The Portmaster has you covered.
+        <p class="showcase-one-right-desc">
+          Make your own rules. Completely cut off applications from the internet, block specific connection types, or restrict connections to certain countries per app or globally.
         </p>
-        <div class="py-10 sm:py-10 text-center sm:flex">
-          <a href="{{ site.portmaster_url }}">
-            <button type="button" style="background-color: #000;" class="transform hover:scale-95 inline-flex items-center px-10 py-3 border border-transparent text-xs leading-5 font-extrabold rounded-full text-white hover:bg-indigo-500 focus:outline-none focus:border-indigo-700 active:bg-indigo-700 transition duration-150 ease-in-out uppercase">
-              Discover the Portmaster
-            </button>
-          </a>
-        </div>
-      </div>
-    </div>
-    <div class="mx-auto md:ml-auto row-start-1 self-end md:self-center">
-      <img class="" src="{{ site.img_url }}page-specific/portmaster/Set-global-and-per-app-configureation.png" alt="">
+        <a class="btn-secondary" href="{{ site.features_url }}">Discover More features</a>
     </div>
   </div>
-</section>
-<section>
-  <div class="items-center h-full pb-8 lg:pb-24 mt-8 md:mt-32 lg:mt-64">
-    <div class="container mx-auto px-8 sm:px-0 flex">
-      <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:flex">
-        <div class="py-12 bg-white">
-          <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="lg:text-center">
-              <!-- hide the huge "Follow Us" in mobile & md devices for now, made width problems -->
-              <span style="font-size: 12rem; font-weight: 800; margin-top: -9rem; opacity: 0.05;" class="z-0 ml-0 w-full left-0 text-center absolute bg-top hidden lg:block">Follow Us</span>
-              <h2 class="text-5xl tracking-tight font-extrabold leading-none md:py-10 text-center" style="position: relative;">
-                Blog, Podcast & Videos
-              </h2>
-            </div>
-            <div class="mt-8 lg:mt-32">
-              <ul class="md:grid md:grid-cols-2 lg:grid-cols-3 md:col-gap-8 md:row-gap-10 max-w-sm mx-auto md:max-w-full">
-                {% assign all_publications = site.publications | sort: "date" | reverse %}
 
-                {% for publication in all_publications limit: 6 %}
-                  {% if publication.category == "blog" %}
-                    {% assign post = publication %}
-                    {% include thumbnail_blog.html pre_header="BLOG" %}
-                  {% elsif publication.category == "video" %}
-                    {% assign video = publication %}
-                    {% include thumbnail_video.html pre_header="VIDEO" %}
-                  {% elsif publication.category == "podcast" %}
-                    {% assign episode = publication %}
-                    {% include thumbnail_podcast.html pre_header="PODCAST" %}
-                  {% endif %}
-                {% endfor %}
-              </ul>
-              <div class="pt-20 flex w-full">
-                <div class="mx-auto grid md:block">
-                  <a class="mx-auto" href="{{ site.blog_url }}">
-                    <button type="button" style="background-color: #000;" class="scale-110 md:scale-100 transform hover:scale-95 inline-flex items-center px-10 py-3 border border-transparent text-xs leading-5 font-extrabold rounded-full text-white hover:bg-indigo-500 focus:outline-none focus:border-indigo-700 active:bg-indigo-700 transition duration-150 ease-in-out uppercase">
-                      Blogs
-                    </button>
-                  </a>
-                  <a class="mx-auto" href="{{ site.podcast_url }}">
-                    <button type="button" style="background-color: #000;" class="mt-8 mb-8 md:mt-0 md:mb-0 md:ml-4 md:mr-4 scale-110 md:scale-100 transform hover:scale-95 inline-flex items-center px-10 py-3 border border-transparent text-xs leading-5 font-extrabold rounded-full text-white hover:bg-indigo-500 focus:outline-none focus:border-indigo-700 active:bg-indigo-700 transition duration-150 ease-in-out uppercase">
-                      Podcast
-                    </button>
-                  </a>
-                  <a class="mx-auto" href="{{ site.video_url }}">
-                    <button type="button" style="background-color: #000;" class="scale-110 md:scale-100 transform hover:scale-95 inline-flex items-center px-10 py-3 border border-transparent text-xs leading-5 font-extrabold rounded-full text-white hover:bg-indigo-500 focus:outline-none focus:border-indigo-700 active:bg-indigo-700 transition duration-150 ease-in-out uppercase">
-                      Videos
-                    </button>
-                  </a>
-                </div>
-              </div>
-            </div>
+  {% include download_container.html %}
+
+  <div class="blogpod-container">
+      <div class="blogpod-container-top">
+          <span class="blogpod-container-top-bg-title" style="margin-top: -6rem; opacity: 0.11;">Follow Us</span>
+          <h2 class="blogpod-container-top-title">
+              Blog, Podcast &amp; Videos
+          </h2>
+          <div class="col-container-center pt-5 md:pt-0  w-full md:w-max text-center md:text-left">
+            <a class="btn-secondary" href="{{ site.blog_url }}">Blogs</a>
+            <a class="btn-secondary" href="{{ site.podcast_url }}">Podcast</a>
+            <a class="btn-secondary" href="{{ site.video_url }}">Videos</a>
           </div>
-        </div>
       </div>
-    </div>
+
+      <div class="blogpod-container-bottom">
+          {% assign all_publications = site.publications | where_exp:"item",
+"item.hide_from_features != true" | sort: "date" | reverse %}
+          {% for publication in all_publications limit: 6 %}
+            {% if publication.category == "blog" %}
+              {% assign post = publication %}
+              {% include thumbnail_blog.html pre_header="BLOG" %}
+            {% elsif publication.category == "video" %}
+              {% assign video = publication %}
+              {% include thumbnail_video.html pre_header="VIDEO" %}
+            {% elsif publication.category == "podcast" %}
+              {% assign episode = publication %}
+              {% include thumbnail_podcast.html pre_header="PODCAST" %}
+            {% endif %}
+          {% endfor %}
+      </div>
+
   </div>
 </section>

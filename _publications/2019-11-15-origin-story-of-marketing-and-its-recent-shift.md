@@ -12,7 +12,7 @@ tags:
 - privacy
 - business
 - marketing
-podcast_link: /assets/podcast/010-origin-story-of-marketing-and-its-recent-shift.mp3
+podcast_link: podcast/010-origin-story-of-marketing-and-its-recent-shift.mp3
 podcast_file_size: 28.4 MB
 podcast_duration: "39:02"
 # actual byte size
@@ -22,7 +22,7 @@ summary: "
 
 <h4>Old Website & Design</h4>
 
-- <a href='https://safing.io/assets/podcast/img/old_design.png'>https://safing.io/assets/podcast/img/old_design.png</a><br/>
+- <a href='https://safing.io/assets/img/archive/previous_designs/homepage_v2.png'>https://safing.io/assets/img/archive/previous_designs/homepage_v2.png</a><br/>
 
 <h4>Participate</h4>
 

@@ -1,285 +1,213 @@
 ---
-title: Safing Privacy Network
+title: Safing Portmaster - SPN Features
 layout: page
 ---
 
-<div class="notification w-full text-center text-white p-2" style="background-color: #6188ff;">
-  <div class="mx-auto flex">
-    <img src="{{ site.img_url }}icons/info.svg" class="ml-auto h-4 w-4 self-center mr-2">
-    <div class="mr-auto">
-      <span class="w-auto text-sm">SPN is in Pre-Alpha and not publicily available. That is why there are no screenshots of the software on this page.</span>
-      <a href="/spn/#faq" class="underline text-sm self-center ml-2 ">Read FAQ</a>
-    </div>
-  </div>
-</div>
-<header class="h-full">
-  <div class="flex items-center h-full pt-20 md:pt-32 md:pb-40">
-    <div class="container mx-auto sm:px-8 sm:px-0">
-      <div class="container mx-auto px-8 sm:px-0 flex">
-        <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:flex">
-          <div class="lg:pb-0 m0-0 lg:mr-40 self-center">
-            <span style="font-size: 12rem; font-weight: 800; margin-top: -5rem; margin-left: 6rem; z-index: -1;" class="absolute transform scale-50 lg:scale-125">
-              <img src="{{ site.img_url }}shapes/circle-md.png" alt="">
-            </span>
-            <!-- <video style="box-shadow: 0 0px 90px 0 rgba(59, 93, 199, 0.3), 0 0px 5px 0 rgba(0, 0, 0, 0.05);" class="z-30 rounded-md max-w-full max-h-auto transform scale-70" height="1220" width="1220" playsinline="" preload="auto" src="{{ site.assets_url }}video/interim.mp4"
-              controls muted loop></video> -->
-              <img style="box-shadow: 0 0px 90px 0 rgba(59, 93, 199, 0.3), 0 0px 5px 0 rgba(0, 0, 0, 0.05);" class="z-30 rounded-md max-w-full max-h-auto transform scale-70" height="1220" width="1220" src="{{ site.img_url }}/placeholder.png" alt="">
-            <span style="font-size: 12rem; font-weight: 800; margin-top: -4.5rem; margin-left: -3rem; z-index: -1;" class="absolute transform scale-50 lg:scale-125">
-              <img src="{{ site.img_url }}shapes/circle-sm.png" alt="">
-            </span>
-
-          </div>
-          <div class="inline-block text-center md:text-left">
-            <h2 class="text-6xl tracking-tight font-extrabold leading-none py-10 lg:w-3/4">
-              <!-- the &nbsp; is super nice for bigger screens, but breaks stuff on mobile -->
-              <!-- hence, we only have the header with &nbsp; on md+ devices -->
-              <span class="block md:hidden">Safing Privacy Network</span>
-              <span class="hidden md:block">Safing&nbsp;Privacy Network</span>
-            </h2>
-            <p class="text-md opacity-55 max-w-4xl">
-              With the SPN you protect all your connections from mass surveillance. Prevent all Internet Service Providers from collecting and selling your private activities.
-            </p>
-            <div class="py-10 sm:py-10 md:flex text-center">
-              <a href="#pricing">
-                <button type="button" style="background-color: #6188ff;" class="mb-5 md:mb-0 transform hover:scale-95 inline-flex items-center px-5 px-10 py-3 border border-transparent text-xs leading-5 font-extrabold rounded-full text-white hover:bg-indigo-500 focus:outline-none focus:border-indigo-700 active:bg-indigo-700 transition duration-150 ease-in-out uppercase">
-                  <span class="pr-3 text-2xl wiggle">🎉</span>Pre-order SPN
-                </button>
-              </a>
-              <br>
-              <a href="{{ site.portmaster_url }}" class="transition duration-150 ease-in-out hover:opacity-100 self-center md:pl-8 uppercase opacity-55 text-xs font-bold">Built on the Portmaster</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</header>
-<section style="margin-top: 3rem;">
-  <div class="text-center pb-24 lg:pb-48">
-    <h2 class="text-5xl tracking-tight font-extrabold leading-none py-10 mr-auto ml-auto">
-      Protect Your Meta&#8209;Data
-    </h2>
-    <p class="text-md opacity-55 w-auto mx-auto max-w-lg">
-      Seek true privacy. Do not overlook meta-data: which websites you visit and how frequently tell more about you than knowing what you actually do on them.
-    </p>
-  </div>
-  <div class="items-center h-full">
-    <div class="container mx-auto px-8 sm:px-0 flex">
-      <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:flex  items-center">
-        <div class="lg:pb-0 m0-0 lg:mr-48 self-center">
-          <img src="{{ site.img_url }}page-specific/spn/layers.gif" alt="">
-        </div>
-        <div class="inline-block max-w-lg">
-          <h2 style="max-width: 470px; line-height: 60px;" class="text-5xl tracking-tight font-extrabold leading-none py-10 lg:w-2/3">
-            Onion Layer Encryption
-          </h2>
-          <p class="text-md opacity-55 max-w-lg">
-            Re-route all your connections through our multi-hop network to decouple your identity from the destination. With onion-encryption, no single party knows who you are and where you are going to. Inspired by Tor.
-          </p>
-          <div class="py-10 flex">
-            <a href="{{ site.blog_url }}2020/01/22/how-the-spn-compares-to-tor/">
-              <button type="button" style="background-color: #000;" class="transform hover:scale-95 inline-flex items-center px-10 py-3 border border-transparent text-xs leading-5 font-extrabold rounded-full text-white hover:bg-indigo-500 focus:outline-none focus:border-indigo-700 active:bg-indigo-700 transition duration-150 ease-in-out uppercase">
-                Compare the SPN to TOR
-              </button>
-              <a href="{{ site.img_url }}spn-labeled/spn-core.png" class="transition duration-150 ease-in-out hover:opacity-100 self-center md:pl-8 uppercase opacity-55 text-xs font-bold">
-                View explainer-image
-              </a>
+<section class="general-layout">
+    <div class="space-y-28">
+      <div class="intro-container" id="features">
+        <div class="alert max-w-xl bg-transparent mx-auto" style="display: flex; align-items: center; max-height: 60px;">
+            <div class="horizontal-line" style="height: 2px;"></div>
+            <a class="link text-xl text-center text-white" href="{{ site.pricing_url }}" style="width: 100%; min-width: 205px;">
+                <div style="align-items: center; display: flex; max-width: max-content;">
+                   <span class="block"> SPN / Portmaster<span style="color: #029ad0;"> Pro </span></span>
+                </div>
             </a>
-          </div>
+            <div class="horizontal-line" style="height: 2px;"></div>
         </div>
-      </div>
-    </div>
-  </div>
-  <div class="items-center h-full mt-32 lg:mt-64">
-    <div class="container mx-auto px-8 sm:px-0 flex">
-      <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:flex block justify-center m-auto w-auto">
-        <div class="ml-0 lg:ml-32 lg:hidden self-center">
-          <img src="{{ site.img_url }}page-specific/spn/metadata.gif" alt="">
-        </div>
-        <div class="inline-block max-w-lg">
-          <h2 style="max-width: 470px; line-height: 60px;" class="text-5xl tracking-tight font-extrabold py-10 lg:w-auto">
-            Minimize Your Meta&#8209;Data
-          </h2>
-          <p class="text-md opacity-55 max-w-lg">
-            With the SPN, your meta-data is stripped to a minimum. Abstracting even the size of outgoing packets to diminish what information third parties, like your ISP or the Wi-Fi operator of your local coffee place, can gather about you.
-          </p>
-        </div>
-        <div class="hidden pt-16 lg:pt-0 ml-0 lg:ml-32 lg:block self-center">
-          <img src="{{ site.img_url }}page-specific/spn/metadata.gif" alt="">
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="items-center h-full mt-32 lg:mt-64">
-    <div class="container mx-auto px-8 sm:px-0 flex">
-      <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:flex block justify-center m-auto w-auto  items-center">
-        <div class="ml-0 lg:ml-32 lg:hidden self-center">
-          <img src="{{ site.img_url }}page-specific/spn/network.png" alt="">
-        </div>
-        <div class="inline-block max-w-lg">
-          <h2 style="max-width: 470px; line-height: 60px;" class="text-5xl  tracking-tight font-extrabold leading-none py-10">
-            Distributed Multi Identity Network
-          </h2>
-          <p class="text-md opacity-55 max-w-lg">
-            Instead of exiting all your traffic at one place, route every connection individually to spread your connections across the globe. Use vast amounts of identities (IP addresses) and limit your visibility in the "open" web.
-          </p>
-          <div class="py-10 flex">
-            <a href="{{ site.blog_url }}2020/01/22/how-the-spn-compares-to-vpns/">
-              <button type="button" style="background-color: #000;" class="transform hover:scale-95 inline-flex items-center px-10 py-3 border border-transparent text-xs leading-5 font-extrabold rounded-full text-white hover:bg-indigo-500 focus:outline-none focus:border-indigo-700 active:bg-indigo-700 transition duration-150 ease-in-out uppercase">
-                Compare the SPN to VPNs
-              </button>
-              <a href="{{ site.img_url }}spn-labeled/spn-community.png" class="transition duration-150 ease-in-out hover:opacity-100 self-center md:pl-8 uppercase opacity-55 text-xs font-bold">
-                View explainer-image
-              </a>
-            </a>
-          </div>
-        </div>
-        <div class="hidden pt-16 lg:pt-0 ml-0 lg:ml-32 lg:block self-center">
-          <img src="{{ site.img_url }}page-specific/spn/network.png" alt="">
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="items-center h-full mt-32 lg:mt-64">
-    <div class="container mx-auto px-8 sm:px-0 flex">
-      <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:flex  items-center">
-        <div class="lg:pb-0 m0-0 lg:mr-48 self-center">
-          <img src="{{ site.img_url }}page-specific/spn/switch.gif" alt="">
-        </div>
-        <div class="inline-block max-w-lg">
-          <h2 style="max-width: 470px; line-height: 60px;" class="text-5xl tracking-tight font-extrabold leading-none py-10 lg:w-2/3">
-            No Kill Switch Needed
-          </h2>
-          <p class="text-md opacity-55 max-w-lg">
-            Get peace of mind instead of fearing data-leakage.
-          </p>
-          <p class="text-md opacity-55 max-w-lg pt-4">
-            With the open source Portmaster, all your network connections are intercepted at the kernel-level, putting an end to accidental data exposure.
-          </p>
-          <div class="py-10 flex">
-            <a href="{{ site.portmaster_url }}">
-              <button type="button" style="background-color: #000;" class="transform hover:scale-95 inline-flex items-center px-10 py-3 border border-transparent text-xs leading-5 font-extrabold rounded-full text-white hover:bg-indigo-500 focus:outline-none focus:border-indigo-700 active:bg-indigo-700 transition duration-150 ease-in-out uppercase">
-                Discover the Portmaster
-              </button>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<section class="mt-16 lg:mt-48">
-  <div class="items-center h-full">
-    <div>
-      <div class="max-w-full mx-auto px-4 sm:px-6">
-        <div class="py-12 bg-white">
-          <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8" id="pricing">
-            <div class="text-center">
-              <h2 class="text-5xl tracking-tight font-extrabold leading-none py-10 text-center">
-                Pre-Order the SPN
-              </h2>
-              <p class="text-md opacity-55">
-                Lock in the lower prices forever and join the waitlist to become one of the first SPN users.
-              </p>
-            </div>
-            <div class="mt-16">
-              <ul class="md:grid md:grid-cols-2 lg:grid-cols-2 md:col-gap-8 md:row-gap-10 max-w-4xl mr-auto ml-auto">
-                <li class="text-center md:text-left">
-                  <div class="block transform hover:scale-105 duration-150 ease-in-out hover p-16 rounded-lg">
-                    <span class="text-2xl">Early Adopter Monthly</span>
-                    <div class="block pb-6">
-                      <h1 style="font-size: 3.5rem;" class="font-extrabold pt-6">9.90€ <span class="opacity-55" style="font-size: 1.1rem; font-weight: 500;">/ per month</span></h1>
-                      <span class="text-xl pl-1 opacity-55 line-through">11.90€</span>
-                    </div>
-                    <span class="font-extrabold pt-10 text-md">Includes:</span>
-                    <ul class="">
-                      <li class="pt-4 opacity-55">Access to the SPN</li>
-                      <li class="pt-4 opacity-55">Unlimited Bandwidth</li>
-                      <li class="pt-4 opacity-55">Use on up to 5 devices</li>
-                      <li class="pt-4 opacity-55">17% off compared to Beta-Prices</li>
-                    </ul>
-                    <div class="pt-16">
-                      <a href="{{ site.account_server_url }}pricing">
-                        <button type="button" style="background-color: #000;" class="w-full text-center items-center px-10 py-3 border border-transparent text-xs leading-5 font-extrabold rounded-full text-white transition duration-150 ease-in-out uppercase">
-                          Pre-Order
-                        </button>
-                      </a>
-                    </div>
-                  </div>
-                </li>
-                <li class="mt-10 md:mt-0 text-center md:text-left">
-                  <div class="block transform hover:scale-105 duration-150 ease-in-out hover p-16 rounded-lg">
-                    <span class="text-2xl">Early Adopter Yearly</span>
-                    <div class="block pb-6">
-                      <h1 style="font-size: 3.5rem;" class="font-extrabold pt-6">99.00€ <span class="opacity-55" style="font-size: 1.1rem; font-weight: 500;">/ per year</span></h1>
-                      <span class="text-xl pl-1 opacity-55 line-through">142.80€</span>
-                    </div>
-                    <span class="font-extrabold pt-10 text-md">Includes:</span>
-                    <ul>
-                      <li class="pt-4 opacity-55">Access to the SPN</li>
-                      <li class="pt-4 opacity-55">Unlimited Bandwidth</li>
-                      <li class="pt-4 opacity-55">Use on up to 5 devices</li>
-                      <li class="pt-4 opacity-55">30% off compared to Beta-Prices</li>
-                    </ul>
-                    <div class="pt-16">
-                      <a href="{{ site.account_server_url }}pricing">
-                        <button type="button" style="background-color: #000;" class="w-full text-center items-center px-10 py-3 border border-transparent text-xs leading-5 font-extrabold rounded-full text-white transition duration-150 ease-in-out uppercase">
-                          Pre-Order
-                        </button>
-                      </a>
-                    </div>
-                  </div>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<section class="mb-16 lg:pb-32" id="faq">
-  <div class="bg-white">
-    <div class="max-w-screen-xl mx-auto pt-12 pb-16 sm:pt-16 sm:pb-20 px-4 sm:px-6 lg:pt-20 lg:pb-28 lg:px-8">
-      <div class="text-center pb-12">
-        <h2 class="text-5xl tracking-tight font-extrabold leading-none py-10 text-center">
-          FAQ
+        <h2 class="intro-container-title" style="margin-top: 1rem;">
+            Per-Connection Privacy, System-Wide
         </h2>
-        <p class="text-md opacity-55">
-          You have a question? We answered some already, but you can always contact us at <a href="mailto:hello@safing.io">hello@safing.io</a>
+        <p class="intro-container-desc">
+            Most VPNs route all traffic through a single exit node. SPN routes each connection through a separate path across different nodes, applying layered encryption at each hop, providing per-connection IP separation across all your applications.
         </p>
       </div>
-      <div class="mt-6 pt-10 text-center md:text-left">
-        <dl class="md:grid md:grid-cols-2 md:gap-8">
-          {% for faq in site.data.faq.spn %}
-            <div>
-              <h1 class="text-xl pb-4">
-                {{ faq.q }}
-              </h1>
-              <dd class="mt-2">
-                <p class="text-md opacity-55">
-                  {{ faq.a }}
-                </p>
-              </dd>
-              {% if faq.link %}
-                <p class="text-md pt-4" style="color: #727272;">
-                  <a class="link" href="{{ faq.link.url }}">
-                    {{ faq.link.text }}
-                  </a>
-                </p>
-              {% endif %}
-            </div>
-          {% endfor %}
-          <div>
-            <h1 class="text-xl pb-4">Where can I find your source code?</h1>
-            <dd class="mt-2">
-              <p class="text-md" style="color: #727272;">
-                You can find our code on <a href="{{ site.github_url }}" class="link">Github</a>. <a href="{{ site.github_url }}/portmaster/" class="link">The Portmaster</a>, the <a href="{{ site.github_url }}/portmaster-ui/" class="link">Portmaster UI</a>, the <a href="{{ site.github_url }}/spn/" class="link">SPN</a>, the <a href="{{ site.github_url }}/docs/" class="link">docs</a> and <a href="{{ site.github_url }}/web/" class="link">this website</a> have their respective repositories. <a href="{{ site.github_url }}/jess/" class="link">Jess</a>, the heart of the SPN, which got <a href="https://cure53.de/pentest-report_safing-jess.pdf">audited by Cure53</a>, can also be found online.
-              </p>
-            </dd>
-          </div>
-        </dl>
+      <div class="showcase-one-container-reverse">
+        <div class="showcase-one-left" style="max-width: 850px;">
+            <img src="{{ site.img_url }}page-specific/spn/multiple-identities-for-each-app.png" alt="">
+        </div>
+        <div class="showcase-one-right">
+            <h2 class="showcase-one-right-title" style="max-width: 450px;" id="get-multiple-identities">
+              Get Multiple Identities for Each App
+            </h2>
+            <p class="showcase-one-right-desc">
+              SPN calculates a separate path for each connection, routing it through different nodes and exit points. Each app gets a distinct IP address at a different location.
+            </p>
+        </div>
       </div>
     </div>
-  </div>
+    <div class="showcase-one-container">
+        <div class="showcase-one-left" style="max-width: 950px;">
+            <img src="{{ site.img_url }}page-specific/spn/easily-control-your-privacy.png" alt="">
+        </div>
+        <div class="showcase-one-right">
+            <h2 class="showcase-one-right-title" style="max-width: 350px;" id="easily-adjust-your-privacy">
+                Configurable Privacy
+            </h2>
+            <p class="showcase-one-right-desc">
+              Exclude specific apps or domains from SPN, or restrict exit nodes to certain countries. Each setting is optional. The defaults work for most users without any changes.
+            </p>
+        </div>
+    </div>
+      <div class="showcase-one-container-reverse">
+        <div class="showcase-one-left" style="max-width: 550px;">
+            <img src="{{ site.img_url }}page-specific/spn/built-from-the-ground-up.png" alt="">
+        </div>
+        <div class="showcase-one-right">
+            <h2 class="showcase-one-right-title" style="max-width: 450px;" id="built-from-scratch">
+                Built from Scratch,<br> for Your Privacy
+            </h2>
+            <p class="showcase-one-right-desc">
+              Inspired by Tor, SPN uses onion routing with layered encryption at each hop. The source code is available to inspect and audit.
+            </p>
+            <a class="btn-tertiary px-2" href="{{ site.github_url }}/spn"><i class="icon-github text-md mr-2"></i>Inspect source code</a>
+        </div>
+       </div>
+       <div class="showcase-two-container">
+        <div class="showcase-two-top-break-left">
+            <h2 class="showcase-two-top-title" style="max-width: 550px;">
+                SPN in Action
+            </h2>
+            <p class="showcase-two-top-desc">
+                Watch a short video showing how SPN routes each app's connections through separate paths.
+            </p>
+        </div>
+        <div class="showcase-two-bottom" style="max-width: 850px;">
+            <div class="card" style="background-color: transparent;">
+                <div class="overflow-hidden">
+                     <video preload="auto" src="https://assets.safing.io/spn/feature-tour.mp4" poster="https://assets.safing.io/spn/feature-tour-poster.png" controls="" style="object-fit: cover; border-radius: 12px;">
+                     </video>
+                </div>
+                <img class="hidden lg:block" style="position: absolute; top: -35px; max-width: 80rem; left: -76px; z-index: -1;" src="{{ site.img_url }}page-specific/spn/spn-in-action.png" alt="">
+             </div>
+        </div>
+        <!-- <div class="showcase-bg"></div> -->
+    </div>
+    <div class="showcase-two-container">
+        <div class="showcase-two-top-break-left">
+          <h2 class="showcase-two-top-title" id="feature-comparison-chart" style="max-width: 550px;">
+            Feature Comparison
+          </h2>
+        </div>
+
+        {% include spn_vs_others.html %}
+      </div>
+    <div class="showcase-two-container">
+        <div class="showcase-two-top-break-left">
+          <h2 class="showcase-two-top-title" id="feature-comparison-chart" style="max-width: 550px;">
+            Upgrade Your Privacy
+          </h2>
+          <p class="showcase-two-top-desc">
+            Built with onion routing and layered encryption, designed to protect your network identity at the connection level.
+        </p>
+    </div>
+        <div class="element-x-center max-w-sm md:max-w-7xl">
+            <div class="package-billing darkmode">
+                <div class="package-billing-top">
+                    <div class="package-billing-top-line-left" style="margin-right: 20px;"></div>
+                    <div class="package-billingtop-top-center">
+                        <div class="package-billingtop-top-center-inner">
+                            <span>Per Month</span>
+                            <span>Per Year</span>
+                        </div>
+                    </div>
+                    <div class="package-billing-top-line-right" style="margin-left: 20px;"></div>
+                </div>
+                <input class="package-billing-toggle darkmode" type="checkbox" id="consent_text" name="consent_text" value="yes">
+                <div class="package-billing-bottom">
+                    <div class="content-one">
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 transform scale-90 xl:scale-100 gap-5 lg:gap-28 xl:gap-0 justify-center justify-items-center mx-auto" style="align-items: center;">
+                            {% include pricing_card_free.html unique_id="1" %}
+                            {% include pricing_card_supporter.html price="40" interval="Annual only" plan_id="9" %}
+                            {% include pricing_card_unlimited.html price="8" interval="Month" plan_id="1" %}
+                        </div>
+                    </div>
+                    <div class="content-two">
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 transform scale-90 xl:scale-100 gap-5 lg:gap-28 xl:gap-0 justify-center justify-items-center mx-auto" style="align-items: center;">
+                            {% include pricing_card_free.html unique_id="2" %}
+                            {% include pricing_card_supporter.html price="40" interval="Year" plan_id="10" %}
+                            {% include pricing_card_unlimited.html price="80" interval="Year" plan_id="2" %}
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="flex mx-auto w-max mt-8 space-x-8 items-center opacity-50" style="position: relative; z-index: -1;">
+                <div class="space-x-8 hidden lg:flex items-center">
+                    <img src="{{ site.img_url }}page-specific/pricing/payment-methods/mastercard.png">
+                    <img src="{{ site.img_url }}page-specific/pricing/payment-methods/visacard.png">
+                    <img src="{{ site.img_url }}page-specific/pricing/payment-methods/amex.png">
+                    <img src="{{ site.img_url }}page-specific/pricing/payment-methods/paypal.png">
+                    <img src="{{ site.img_url }}page-specific/pricing/payment-methods/cash.png">
+                    <img src="{{ site.img_url }}page-specific/pricing/payment-methods/monero.png">
+                    <img src="{{ site.img_url }}page-specific/pricing/payment-methods/bitcoin.png">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="faq-container mb-60" id="faq">
+        <div class="faq-container-top">
+            <h2 class="faq-container-top-title">
+                FAQ
+            </h2>
+            <p class="faq-container-top-desc">
+                You have more questions? <a class="link-primary" href="{{ site.discord_url }}">Join the Discord community.</a>
+            </p>
+        </div>
+        <div class="faq-container-bottom">
+          {% for faq in site.data.faq.spn %}
+            <div class="faq-container-bottom-question">
+                <div class="card-faq darkmode hover-scale-out">
+                    <label class="card-label" for="card-toggle-anchor-{{ forloop.index }}">
+                        <div class="wrapper-left">
+                            <div class="card-title">
+                                <h3 class="title">
+                                  {{ faq.q }}
+                                </h3>
+                            </div>
+                        </div>
+                        <div class="wrapper-right">
+                            <i class="icon-arrow"></i>
+                        </div>
+                    </label>
+                    <input class="card-input-toggle" id="card-toggle-anchor-{{ forloop.index }}" type="checkbox">
+                    <div class="card-dropdown-toggle">
+                        <div class="card-dropdown-content">
+                            {{ faq.a }}
+                            {% if faq.link %}
+                              <br>
+                              <br>
+                              <a class="link-primary" href="{{ faq.link.url }}">{{ faq.link.text }}</a>
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+            </div>
+          {% endfor %}
+          {% include source_code_faq.html %}
+        </div>
+    </div>
+    <div class="showcase-two-container">
+        <div class="showcase-two-top-left" style="max-width: 73rem;">
+            <h2 class="showcase-two-top-title" style="max-width: 550px;">
+                SPN News
+            </h2>
+            <p class="showcase-two-top-desc" style="max-width: 430px;">
+                Read everything about the latest updates regarding Portmaster, SPN and Safing.
+            </p>
+        </div>
+        <div class="showcase-two-bottom" style="max-width: 100%;">
+            <div class="blogpod-container" style="margin-top: 0;">
+                <div class="blogpod-container-bottom">
+                    {% assign all_publications = site.publications | where_exp:"item",
+  "item.hide_from_features != true" | sort: "date" | reverse %}
+                    {% for publication in all_publications limit: 3 %}
+                    {% if publication.category == "blog" %}
+                        {% assign post = publication %}
+                        {% include thumbnail_blog.html pre_header="BLOG" %}
+                    {% endif %}
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
 </section>
